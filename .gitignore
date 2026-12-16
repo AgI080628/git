@@ -1,0 +1,15 @@
+# Logs
+debug.log
+*.log
+
+# Local tool / plugin data
+.memsearch/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
